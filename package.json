@@ -1,0 +1,21 @@
+{
+  "name": "simple-mcp-server",
+  "version": "1.0.0",
+  "description": "一个简单的 MCP 服务器示例，支持查询本地数据库",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "server"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}
+
